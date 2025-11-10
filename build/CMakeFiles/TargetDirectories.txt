@@ -1,0 +1,3 @@
+/home/asher/cellectric/pg_rpc_scaffold/build/CMakeFiles/prog.dir
+/home/asher/cellectric/pg_rpc_scaffold/build/CMakeFiles/edit_cache.dir
+/home/asher/cellectric/pg_rpc_scaffold/build/CMakeFiles/rebuild_cache.dir
